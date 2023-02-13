@@ -30,7 +30,7 @@ Features making the ZEN well-suited to milonga DJing are:
 
 =Limitations=
 * Charge meter can show 10% remaining when charge is almost at zero.
-* The SD Card option's functionality is minimal, leaving this option not useful for DJing.
+* SD Card storage's functionality is only a small subset of that of internal storage's e.g. menus cannot be accessed while playing from it, its tracks cannot be included in playlists, and it tracks are absent from the track menus (Artist, Album) etc. This leaves it not useful for DJing.
 * On two units, queuing an All Tracks list of 1950 tracks once caused a freeze which required reset. This happens apparently only under certain conditions, unrecorded.
 
 =Purchasing=
