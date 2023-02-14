@@ -1,3 +1,5 @@
+(2023-02-12 Forked from https://tango.info/wiki/Creative_ZEN https://web.archive.org/web/20221218235145/https://tango.info/wiki/Creative_ZEN )
+
 The '''ZEN''' is a family of portable media player models of which three are particularly suited to milonga DJing. It is also called '''Creative ZEN''' after its manufacturer, and '''ZEN Classic''' to disambiguate with respect to other Creative families - ZEN MX, ZEN X-Fi, ZEN Style etc.
 
 The ZEN family models are operationally identical, differing only in storage capacity (2 to 32Gb) and colour.
