@@ -1,13 +1,10 @@
-(2023-02-14 forked from https://tango.info/wiki/User:Chrisjjj/TINT-based_filing  https://web.archive.org/web/20221117172234/https://tango.info/wiki/User:Chrisjjj/TINT-based_filing 
-)
-
 ==Overview==
 
 TINT-based filing is an audio track filenaming scheme that uses only the track's [[TINT]] as the distinguishing segment of the full pathname. The pathname takes the following format:
 
 <pre><nowiki><root>\<TIN>\<Side#>\<Track#>.<ext></nowiki></pre> 
 
-where <tt>/</tt> represents the name segment separator appropriate to the filing system.
+where <tt>\</tt> represents the name segment separator appropriate to the filing system.
 
 For example, track 1 of CD 1 of the album having TIN 00008637207120 could have the pathname:
 
@@ -60,3 +57,7 @@ To ease location of a particular album, the root folder may contain additional s
 * [[User:Chrisjjj/TINT-based filing migration]]
 * [[pathnames]]
 * [[listing pathnames to file]]
+
+==Admin==
+2023-02-14 forked from https://tango.info/wiki/User:Chrisjjj/TINT-based_filing  https://web.archive.org/web/20221117172234/https://tango.info/wiki/User:Chrisjjj/TINT-based_filing 
+
